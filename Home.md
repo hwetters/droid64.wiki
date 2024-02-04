@@ -1,6 +1,7 @@
 # Welcome to the DroiD64 wiki!
 
 ## What DroiD64 can do
+
 DroiD64 is a graphical file manager for D64, D67, D71, D80, D81, D82, D88, T64 and LNX files.
 This is a file manager for disk-images suitable for the Commodore 64 and others. These disk-images are usually stored as .D64 files having a size of 174848 bytes. The idea with DroiD64 is to make life easier for Commodore 64 fans, especially for those using Mac and Linux systems as there are tools available for Windows anyway.
 
@@ -20,6 +21,9 @@ Supported image file formats:
 - LNX
 
 ## Features
+![image](https://github.com/hwetters/droid64/assets/39957566/33c7047f-803a-4f75-b0f3-d9cfa11bf89e)
+
+
 
 ### Disk operations
 
